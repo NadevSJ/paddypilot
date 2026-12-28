@@ -1,0 +1,17 @@
+# Secret keys never go to GitHub.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Things the computer makes by itself.
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Private notes and hidden system files.
+private/
+.DS_Store
+Thumbs.db
