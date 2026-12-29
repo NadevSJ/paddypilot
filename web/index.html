@@ -4,11 +4,195 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PaddyPilot: farm advice with proof</title>
+  <meta name="description" content="An AI helper for paddy farmers in Sri Lanka. Every answer shows its source, its date and what is missing.">
+  <meta name="theme-color" content="#0e0828">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
 </head>
 <body>
-  <h1>Ask your field. Get advice with proof.</h1>
-  <p lang="si">සාක්ෂි සහිත උපදෙස්</p>
-  <p>PaddyPilot is an AI helper for paddy farmers in Sri Lanka. I build it in the open, from zero, in 42 days.</p>
-  <p>I'm Nadev and today is my first day in PaddyPilot system building.</p>
+  <a class="skip" href="#main">Go to the content</a>
+
+  <header class="top">
+    <a class="brand" href="#start">
+      <span>PaddyPilot</span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Main menu">
+      <a href="#proof">How it works</a>
+      <a href="#promises">Seven promises</a>
+      <a href="#season">One season</a>
+      <a href="#questions">Questions</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" id="start">
+      <div class="hero-words">
+        <h1>Ask your field. Get advice with proof.</h1>
+        <p>PaddyPilot is an AI helper for paddy farmers in Sri Lanka. Every answer shows where it comes from, how old it is and what is missing.</p>
+        <p class="actions">
+          <a class="button" href="#demo">See an answer with proof</a>
+          <a class="button quiet" href="#proof">How it works</a>
+        </p>
+      </div>
+
+      <aside class="proof on-field" aria-label="Example of a proof card">
+        <h2>Field 7 is weak in one corner</h2>
+        <dl>
+          <div><dt>Plant health</dt><dd>0.41</dd></div>
+          <div><dt>Picture taken</dt><dd>24 December</dd></div>
+          <div><dt>Source</dt><dd>Satellite, 10 m squares</dd></div>
+        </dl>
+        <p class="note">Example with practice data</p>
+      </aside>
+    </section>
+
+    <p class="status">In development until 7 February 2027. This page shows prepared examples, not live advice.</p>
+
+    <section class="band demo" id="demo">
+      <h2>Ask, and watch the proof arrive</h2>
+      <p class="lead">Choose a question. The answers are prepared examples with practice numbers.</p>
+      <div class="chat">
+        <div class="asks" id="asks"></div>
+        <div class="answer" id="answer" aria-live="polite">
+          <p>The first examples arrive here on 2 January.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="proof">
+      <h2>Four places where proof comes from</h2>
+      <ul class="sources">
+        <li class="sky">
+          <h3>Your field from space</h3>
+          <p>A satellite takes a new picture about every five days. When clouds hide your field, PaddyPilot says so.</p>
+        </li>
+        <li class="rain">
+          <h3>The rain that is coming</h3>
+          <p>The forecast for the next 48 hours at your field, not for the whole district.</p>
+        </li>
+        <li class="guide">
+          <h3>The official guides</h3>
+          <p>Each rule comes with the name of the document, the page and the date. No rule found means no rule told.</p>
+        </li>
+        <li class="price">
+          <h3>The market price</h3>
+          <p>With the day it was written down. If there is no price for today, you will read exactly that.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="band" id="promises">
+      <h2>Seven promises, growing in the open</h2>
+      <p class="lead">Each plot is one promise. Under water means planned, green means it works on the test bench, ripe means tested and online.</p>
+      <ol class="tract">
+        <li class="plot" data-stage="water">
+          <h3>Real prices or none</h3>
+          <p>It never makes up a price. Without a price for today it shows the last one and its date.</p>
+          <time datetime="2027-01-18">Planned for 18 January</time>
+        </li>
+        <li class="plot" data-stage="water">
+          <h3>It tells you what is missing</h3>
+          <p>One slow or broken source does not stop the answer. You see which part is missing.</p>
+          <time datetime="2027-01-22">Planned for 22 January</time>
+        </li>
+        <li class="plot" data-stage="water">
+          <h3>Private numbers stay private</h3>
+          <p>Phone and identity card numbers are hidden before the AI reads your message.</p>
+          <time datetime="2027-01-25">Planned for 25 January</time>
+        </li>
+        <li class="plot" data-stage="water">
+          <h3>It remembers only what you allow</h3>
+          <p>Your field, your variety and your sowing day. One tap deletes everything.</p>
+          <time datetime="2027-01-27">Planned for 27 January</time>
+        </li>
+        <li class="plot" data-stage="water">
+          <h3>It asks before it guesses</h3>
+          <p>One short question when something important is not clear.</p>
+          <time datetime="2027-01-28">Planned for 28 January</time>
+        </li>
+        <li class="plot" data-stage="water">
+          <h3>Today's rules, not old ones</h3>
+          <p>When a guide changes, the old page is no longer used. Every rule shows its date.</p>
+          <time datetime="2027-01-15">Planned for 15 January</time>
+        </li>
+        <li class="plot" data-stage="water">
+          <h3>Your language</h3>
+          <p>Write in Sinhala or English. The numbers stay exactly the same in both.</p>
+          <time datetime="2027-01-29">Planned for 29 January</time>
+        </li>
+      </ol>
+    </section>
+
+    <section class="band" id="season">
+      <h2>One season, 105 days, one helper</h2>
+      <p class="lead">A variety that needs 105 days grows in three parts. In each part you need different answers.</p>
+      <ol class="parts">
+        <li>
+          <h3>Young plants</h3>
+          <p>Sowing, water level, weeds, the first fertiliser.</p>
+          <span>Day 1 to 40</span>
+        </li>
+        <li>
+          <h3>Flowers</h3>
+          <p>Leaf diseases, insects, enough water. Now the plant needs you most.</p>
+          <span>Day 41 to 75</span>
+        </li>
+        <li>
+          <h3>Ripe grain</h3>
+          <p>When to drain, when to cut, and what the market pays.</p>
+          <span>Day 76 to 105</span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="band officers" id="officers">
+      <div>
+        <h2>For farming officers: which field needs you today?</h2>
+        <p>One list for the whole area, sorted by what is urgent. From day 38 on, each line opens the proof behind it.</p>
+        <table>
+          <caption>Practice data, 25 December</caption>
+          <thead>
+            <tr><th scope="col">Field</th><th scope="col">Health</th><th scope="col">Why visit</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">7</th><td>0.41</td><td>Weaker than on the last three pictures</td></tr>
+            <tr><th scope="row">12</th><td>0.52</td><td>Farmer sent a photo of a sick leaf</td></tr>
+            <tr><th scope="row">3</th><td>0.74</td><td>Ready to harvest, rain is coming</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="band" id="questions">
+      <h2>Questions people ask</h2>
+      <details>
+        <summary>Is this official advice?</summary>
+        <p>No. PaddyPilot quotes official guides and shows the page. The decision stays with you and your farming officer.</p>
+      </details>
+      <details>
+        <summary>Can I use it today?</summary>
+        <p>Not yet. You can try the prepared examples on this page. The first live version is planned for 7 February 2027.</p>
+      </details>
+      <details>
+        <summary>What happens with my data?</summary>
+        <p>This page collects nothing. It has no counters, no advertising and loads nothing from other websites.</p>
+      </details>
+      <details>
+        <summary>Who makes this?</summary>
+        <p>Nadev, a student of computer systems engineering in Sri Lanka. Every line of code is on GitHub.</p>
+      </details>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <p class="foot-big">PaddyPilot</p>
+    <p>
+      <strong lang="si">සාක්ෂි සහිත උපදෙස්</strong><br>
+      <span>Advice with proof. Built from zero in 42 days, in the open.</span>
+    </p>
+    <p><a href="https://github.com/NadevSJ/paddypilot">See the code on GitHub</a></p>
+  </footer>
 </body>
 </html>
