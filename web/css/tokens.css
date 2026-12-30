@@ -1,0 +1,64 @@
+/* The paint box. Every colour, size and space of the website has one name here. */
+
+@font-face {
+  font-family: "Unbounded";
+  src: url("../fonts/unbounded-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Yaldevi";
+  src: url("../fonts/yaldevi-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: "Yaldevi";
+  src: url("../fonts/yaldevi-sinhala-wght-normal.woff2") format("woff2");
+  font-weight: 200 700;
+  font-display: swap;
+  unicode-range: U+0D81-0DF4, U+200C-200D, U+25CC;
+}
+
+:root {
+  /* ground and words */
+  --paper: #ffffff;
+  --mist: #f4f1ff;
+  --ink: #17113a;
+  --ink-soft: #544c7d;
+  --line: #dfd8f7;
+  --night: #0e0828;     /* space: the ground for everything that glows */
+
+  /* what each colour means */
+  --proof: #cc0f5b;     /* infrared, dark enough for words: a proof */
+  --glow: #ff2d7e;      /* the same infrared, bright: only for shapes */
+  --water: #9fecf7;     /* a plot under water: planned */
+  --leaf: #a6ea4c;      /* a green plot: it grows */
+  --ripe: #ffc93f;      /* a ripe plot: done */
+  --bund: #6d3f8f;      /* the small walls between the plots */
+  --go: #c8ff3e;        /* the colour of young paddy: press here */
+
+  /* type */
+  --font: "Yaldevi", "Noto Sans Sinhala", "Iskoola Pota", system-ui, sans-serif;
+  --font-big: "Unbounded", "Yaldevi", "Noto Sans Sinhala", "Iskoola Pota", system-ui, sans-serif;
+  --size-small: 1rem;
+  --size-body: 1.125rem;
+  --size-lead: clamp(1.2rem, 1.1rem + 0.5vw, 1.45rem);
+  --size-h3: clamp(1.3rem, 1.2rem + 0.4vw, 1.5rem);
+  --size-h2: clamp(1.75rem, 1.15rem + 2.5vw, 3.4rem);
+  --size-h1: clamp(2.2rem, 1.1rem + 4.4vw, 5.1rem);
+
+  /* space: one step is 8 pixels */
+  --s1: 0.5rem;
+  --s2: 1rem;
+  --s3: 1.5rem;
+  --s4: 2.5rem;
+  --s5: 4rem;
+  --s6: clamp(4rem, 2.5rem + 5vw, 7.5rem);
+
+  --wide: 76rem;        /* the widest a line of blocks may get */
+  --corner: 14px;
+}

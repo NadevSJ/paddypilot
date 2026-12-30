@@ -1,0 +1,46 @@
+/* The ground rules: how every page starts before a single part is painted. */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: var(--size-body);
+  font-weight: 450;
+  line-height: 1.55;
+}
+
+/* Sinhala letters are taller and need more air between the lines. */
+:lang(si) { line-height: 1.75; }
+
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+img, svg, canvas { display: block; max-width: 100%; }
+button, input { font: inherit; color: inherit; }
+
+h1, h2 { font-family: var(--font-big); font-weight: 750; line-height: 1.06; letter-spacing: -0.035em; text-wrap: balance; }
+h1 { font-size: var(--size-h1); }
+h2 { font-size: var(--size-h2); }
+h3 { font-size: var(--size-h3); font-weight: 700; line-height: 1.12; text-wrap: balance; }
+:lang(si) :is(h1, h2, h3) { line-height: 1.3; letter-spacing: 0; }
+:lang(si) h1 { font-size: calc(var(--size-h1) * 0.84); }
+:lang(si) h2 { font-size: calc(var(--size-h2) * 0.94); }
+
+p { max-width: 60ch; text-wrap: pretty; }
+h3 + p { margin-top: 0.35rem; }
+a { color: inherit; text-underline-offset: 0.2em; }
+
+/* Whoever moves with the keyboard always sees where they are: a dark ring with a bright one around it. */
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; box-shadow: 0 0 0 9px var(--go); border-radius: 6px; }
+
+/* A target must not hide under the header. */
+[id] { scroll-margin-top: 6rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

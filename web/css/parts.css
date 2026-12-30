@@ -1,0 +1,23 @@
+/* Parts that are used in many places: sections, buttons, small texts. */
+
+/* ---- a section of the page. The words never get wider than --wide. ---- */
+.band { padding: var(--s6) max(1.25rem, (100% - var(--wide)) / 2); }
+.band > h2 { max-width: 15em; }
+.lead { margin-top: var(--s2); font-size: var(--size-lead); color: var(--ink-soft); }
+.note { margin-top: 0.6rem; font-size: var(--size-small); color: var(--ink-soft); }
+
+/* ---- buttons ---- */
+.button {
+  display: inline-block; padding: 0.85rem 1.5rem;
+  background: var(--go); color: var(--ink);
+  border-radius: 999px; font-weight: 700; text-decoration: none;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.button:hover { transform: scale(1.03); box-shadow: 0 12px 26px rgb(23 17 58 / 0.28); }
+.button.quiet { background: rgb(255 255 255 / 0.9); }
+
+/* ---- the line that says: in development ---- */
+.status { max-width: none; padding: 0.9rem 1.25rem; background: var(--night); color: var(--paper); text-align: center; font-size: var(--size-small); }
+
+/* ---- words that only a screen reader reads aloud ---- */
+.only-read { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
